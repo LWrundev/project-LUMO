@@ -1,0 +1,36 @@
+/* 陰影設定 */
+@utility shadow-nav-active {
+  box-shadow:
+    0 2px 18px 0 color-mix(in oklch, var(--color-neutral-950) 16%, transparent),
+    3px 3px 11px 0
+      color-mix(in oklch, var(--color-neutral-950) 25%, transparent);
+}
+
+@utility box-shadow-notice {
+  box-shadow: 0 4px 4px rgb(0 0 0 / 0.1);
+}
+
+/* 角色光暈 */
+.char-glow {
+  position: relative;
+  isolation: isolate;
+  display: inline-block;
+}
+
+.char-glow::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  width: 70%;
+  height: 70%;
+  border-radius: 50%;
+
+  background: rgba(47, 158, 255, 0.631);
+  filter: blur(18px);
+
+  z-index: -1;
+  pointer-events: none;
+}

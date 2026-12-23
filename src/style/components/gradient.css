@@ -1,0 +1,160 @@
+/* 漸層設定 */
+@utility bg-gradient-brand {
+  background-image: linear-gradient(#763296, #291b53);
+}
+@utility bg-gradient-level-card {
+  background-image: linear-gradient(
+    90deg,
+    var(--color-magenta-400),
+    var(--color-purple-400)
+  );
+}
+@utility bg-gradient-intro-card {
+  background-image: linear-gradient(
+    var(--color-magenta-400),
+    var(--color-purple-400)
+  );
+}
+@utility bg-nav-gradient {
+  background-image: linear-gradient(
+    90deg,
+    color-mix(in srgb, #ff4edf 70%, transparent),
+    color-mix(in srgb, var(--color-purple-800) 70%, transparent)
+  );
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+}
+@utility bg-gradient-intimacy {
+  background-image: linear-gradient(
+    90deg,
+    var(--color-purple-400),
+    var(--color-purple-700)
+  );
+}
+@utility bg-gradient-chat-failed {
+  background-image: linear-gradient(92.09deg, #7992ff, var(--color-purple-500));
+}
+@utility bg-gradient-close-level {
+  background-image: linear-gradient(
+    92.09deg,
+    var(--color-magenta-400),
+    var(--color-purple-400)
+  );
+}
+
+@utility btn-primary {
+  background-image: linear-gradient(90deg, #ff4edf, var(--color-purple-800));
+}
+@utility btn-primary-pressed {
+  background-image:
+    linear-gradient(rgba(225, 225, 225, 0.7), rgba(225, 225, 225, 0.7)),
+    linear-gradient(90deg, #ff4edf, var(--color-purple-800));
+}
+@utility btn-primary-disable {
+  background-color: var(--color-purple-300);
+  background-image:
+    linear-gradient(rgba(225, 225, 225), rgba(225, 225, 225)),
+    linear-gradient(90deg, #ff4edf, var(--color-purple-800));
+}
+@utility bg-gradient-swipe-match-result {
+  background-image: linear-gradient(
+    var(--color-magenta-200),
+    var(--color-magenta-900)
+  );
+}
+
+/* 漸層邊線 */
+.distance-card {
+  position: relative;
+  border-radius: var(--radius);
+  background: rgb(from var(--color-neutral-50) r g b / 10%);
+}
+
+.distance-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 1px solid transparent;
+  border-radius: inherit;
+  background: linear-gradient(
+      to right,
+      var(--color-magenta-400),
+      var(--color-purple-400)
+    )
+    border-box;
+  mask:
+    linear-gradient(#fff 0 0) padding-box,
+    linear-gradient(#fff 0 0);
+  mask-composite: exclude;
+  pointer-events: none;
+}
+.message-area {
+  position: relative;
+  isolation: isolate;
+  border-radius: 24px 24px 0 0;
+}
+
+.message-area::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  bottom: -2.125rem;
+  border: 1px solid transparent;
+  border-radius: inherit;
+  background: linear-gradient(
+      to right,
+      var(--color-purple-700),
+      var(--color-magenta-500),
+      var(--color-purple-700)
+    )
+    border-box;
+  mask:
+    linear-gradient(#fff 0 0) padding-box,
+    linear-gradient(#fff 0 0);
+  mask-composite: exclude;
+  pointer-events: none;
+  z-index: -1;
+}
+.message-area::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  bottom: -2.125rem;
+  border-radius: inherit;
+  background: rgb(from var(--color-neutral-950) r g b / 25%);
+  pointer-events: none;
+  z-index: -2;
+}
+
+.match-result {
+  position: relative;
+  isolation: isolate;
+  border-radius: 24px 24px 0 0;
+}
+
+.match-result::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  bottom: -20rem;
+  border: 1px solid transparent;
+  border-radius: inherit;
+  background: linear-gradient(var(--color-magenta-200), var(--color-purple-500))
+    border-box;
+  mask:
+    linear-gradient(#fff 0 0) padding-box,
+    linear-gradient(#fff 0 0);
+  mask-composite: exclude;
+  pointer-events: none;
+  z-index: -1;
+}
+.match-result::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  bottom: -20rem;
+  border-radius: inherit;
+  background: rgb(from var(--color-purple-900) r g b / 50%);
+  pointer-events: none;
+  z-index: -2;
+}

@@ -1,0 +1,37 @@
+/* 文字設定 */
+
+.h1 {
+  @apply text-[2rem] leading-[120%] font-bold tracking-[0.08em];
+}
+
+.h2 {
+  @apply text-[1.75rem] leading-[120%] font-bold tracking-[0.08em];
+}
+
+.h3 {
+  @apply text-[1.5rem] leading-[120%] font-bold tracking-[0.04em];
+}
+
+.h4 {
+  @apply text-[1.375rem] leading-[140%] font-bold tracking-[0.08em];
+}
+
+.h5 {
+  @apply text-[1.125rem] leading-[140%] font-bold tracking-[0.08em];
+}
+
+.text1 {
+  @apply text-[1rem] leading-[150%] font-medium;
+}
+
+.text2 {
+  @apply text-[0.875rem] leading-[150%] font-medium;
+}
+
+.text3 {
+  @apply text-[0.75rem] leading-[150%] font-medium;
+}
+
+.text4 {
+  @apply text-[0.625rem] leading-[140%] font-medium;
+}

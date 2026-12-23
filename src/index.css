@@ -1,0 +1,30 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource/noto-sans-tc";
+
+/* ========================================
+   2. Design Tokens & Base
+======================================== */
+@import "./style/base/theme.css";
+@import "./style/base/reset.css";
+
+/* ========================================
+   3. Global Utilities
+======================================== */
+@import "./style/utilities/layout.css";
+@import "./style/utilities/typography.css";
+@import "./style/utilities/effects.css";
+@import "./style/utilities/animations.css";
+@import "./style/utilities/scrollbar.css";
+
+/* ========================================
+   4. Shared Components
+======================================== */
+@import "./style/components/gradient.css";
+@import "./style/components/loading.css";
+
+/* ========================================
+   5. Page Styles
+======================================== */
+@import "./style/pages/page-backgrounds.css";

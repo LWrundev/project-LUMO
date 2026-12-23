@@ -1,0 +1,8 @@
+/* 容器設定 */
+
+.container {
+  @apply mx-auto w-full sm:max-w-93.75 relative overflow-hidden h-dvh;
+}
+.demo-padding {
+  @apply sm:pt-12 sm:pb-8.5;
+}

@@ -1,0 +1,95 @@
+@property --flow {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+
+.shooting-star {
+  width: 96px;
+  aspect-ratio: 1;
+  filter: drop-shadow(8px 8px 10px #ffffff);
+  /* 漸層：頭尾同色，週期 120px，才能無縫循環 */
+  background: repeating-linear-gradient(
+    -150deg,
+    var(--color-magenta-50) calc(var(--flow) + 0px),
+    var(--color-purple-200) calc(var(--flow) + 40px),
+    var(--color-magenta-300) calc(var(--flow) + 80px),
+    var(--color-magenta-50) calc(var(--flow) + 120px)
+  );
+
+  /* 用 SVG 當遮罩，漸層只會顯示在線條上 */
+  -webkit-mask: url("/icons/shooting-star.svg") center / contain no-repeat;
+  mask: url("/icons/shooting-star.svg") center / contain no-repeat;
+
+  animation:
+    star-flow 1.6s linear infinite,
+    star-pulse 1.6s ease-in-out infinite;
+}
+
+/* 漸層沿著 30° 方向流動，位移剛好一個週期 */
+@keyframes star-flow {
+  to {
+    --flow: 120px;
+  }
+}
+
+/* 沿右上／左下對角律動，位置不會真的跑掉 */
+@keyframes star-pulse {
+  0%,
+  100% {
+    transform: translate(-4px, 4px) scale(0.96);
+    opacity: 0.85;
+  }
+  50% {
+    transform: translate(4px, -4px) scale(1.04);
+    opacity: 1;
+  }
+}
+@keyframes startxt-pulse {
+  0%,
+  100% {
+    transform: translate(0px, -2px) scale(1.01);
+    opacity: 0.85;
+  }
+  50% {
+    transform: translate(0px, 2px) scale(0.98);
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shooting-star {
+    animation: none;
+  }
+}
+
+.star-glow {
+  filter: drop-shadow(
+      0 0 4px color-mix(in srgb, var(--color-magenta-500) 80%, transparent)
+    )
+    drop-shadow(
+      0 0 12px color-mix(in srgb, var(--color-neutral-50) 80%, transparent)
+    );
+  animation: star-glow 1.6s ease-in-out infinite;
+}
+
+/* 光暈跟著律動一起「呼吸」 */
+@keyframes star-glow {
+  0%,
+  100% {
+    filter: drop-shadow(
+        0 0 3px color-mix(in srgb, var(--color-magenta-500) 60%, transparent)
+      )
+      drop-shadow(
+        0 0 8px color-mix(in srgb, var(--color-neutral-50) 30%, transparent)
+      );
+  }
+  50% {
+    filter: drop-shadow(
+        0 0 5px color-mix(in srgb, var(--color-magenta-500) 90%, transparent)
+      )
+      drop-shadow(
+        0 0 16px color-mix(in srgb, var(--color-neutral-50) 60%, transparent)
+      );
+  }
+}

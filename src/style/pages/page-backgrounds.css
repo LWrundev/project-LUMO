@@ -1,0 +1,26 @@
+.page-bg {
+  @apply min-h-dvh bg-cover bg-center bg-no-repeat;
+}
+.bg-profile {
+  background-image: url("/images/img/Home-bg@2x.webp");
+}
+
+.bg-chatlsit {
+  background-image: url("/images/img/bg-chatlsit.webp");
+}
+.bg-planet-info {
+  background-image: url("/images/img/Introduction-bg@2x.webp");
+}
+
+.bg-match-result {
+  background-image: url("/images/img/match-bg@2x.webp");
+}
+.bg-quick-match {
+  background-image: url("/images/img/Fast match-bg@2x.webp");
+}
+.bg-quiz-result {
+  background-image: url("/images/img/Result-bg@2x.webp");
+}
+.bg-quiz {
+  background-image: url("/images/img/PersonalityQuestion-1.webp");
+}
