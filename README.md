@@ -2,7 +2,7 @@
 
 > 以星際元素為主題，結合性格分類的配對交友 APP 前端作品。著重 UI 切版、元件化開發與互動實作。
 
-**[線上 DEMO](#)**｜手機版 SPA｜React｜TypeScript｜Tailwind CSS
+**[線上 DEMO](https://lwrundev.github.io/project-LUMO/)**｜手機版 SPA｜React｜TypeScript｜Tailwind CSS
 
 **專案亮點**
 
@@ -170,7 +170,8 @@
 ## 安裝與執行
 
 ```bash
-git clone [URL]     # 下載專案
+git clone https://github.com/LWrundev/project-LUMO.git
+                    # 下載專案
 npm install         # 安裝依賴套件
 npm run dev         # 啟動本地開發環境
 npm run build       # 建置正式版本
